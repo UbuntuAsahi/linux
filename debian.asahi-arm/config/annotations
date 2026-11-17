@@ -122,9 +122,9 @@ CONFIG_VIDEO_APPLE_AVD                          note<'{Asahi enablement config}'
 CONFIG_VIDEO_APPLE_ISP                          policy<{'arm64': 'm'}>
 CONFIG_VIDEO_APPLE_ISP                          note<'{Asahi enablement config}'>
 
-
 CONFIG_VIDEO_APPLE_MSR                          policy<{'arm64': 'm'}>
 CONFIG_VIDEO_APPLE_MSR                          note<'{Asahi enablement config}'>
+
 
 # ---- Annotations without notes ----
 
@@ -139,25 +139,19 @@ CONFIG_ARM64_4K_PAGES                           policy<{'arm64': 'n'}>
 CONFIG_ARM64_ACTLR_STATE                        policy<{'arm64': 'y'}>
 CONFIG_ARM64_CONT_PMD_SHIFT                     policy<{'arm64': '5'}>
 CONFIG_ARM64_CONT_PTE_SHIFT                     policy<{'arm64': '7'}>
-CONFIG_ARM64_ERRATUM_3821522                    policy<{'arm64': 'y'}>
 CONFIG_ARM64_VA_BITS_36                         policy<{'arm64': 'n'}>
 CONFIG_ARM64_VA_BITS_39                         policy<{'arm64': '-'}>
 CONFIG_ARM64_VA_BITS_47                         policy<{'arm64': 'n'}>
-CONFIG_ARM64_WORKAROUND_BROKEN_AMU_CONSTCNT     policy<{'arm64': 'y'}>
 CONFIG_ASM_MODVERSIONS                          policy<{'arm64': '-'}>
 CONFIG_BASIC_MODVERSIONS                        policy<{'arm64': '-'}>
 CONFIG_CC_HAS_UBSAN_BOUNDS_STRICT               policy<{'arm64': '-'}>
-CONFIG_CC_OPT_INLINE_MEMSET                     policy<{'arm64': '"-finline-stringops=memset"'}>
-CONFIG_CC_VERSION_TEXT                          policy<{'arm64': '"aarch64-linux-gnu-gcc (Ubuntu 15.3.0-4ubuntu1) 15.3.0"'}>
 CONFIG_CLK_QCM2290_GPUCC                        policy<{'arm64': 'n'}>
 CONFIG_COMMON_CLK_C3_PERIPHERALS                policy<{'arm64': 'y'}>
 CONFIG_CRYPTO_DEV_SUN8I_CE_PRNG                 policy<{'arm64': '-'}>
 CONFIG_CRYPTO_DEV_SUN8I_SS_PRNG                 policy<{'arm64': '-'}>
 CONFIG_DRM_DISPLAY_DP_TUNNEL                    policy<{'arm64': '-'}>
 CONFIG_DRM_EFIDRM                               policy<{'arm64': 'n'}>
-CONFIG_DRM_EXEC                                 policy<{'arm64': 'y'}>
 CONFIG_DRM_GPUSVM                               policy<{'arm64': '-'}>
-CONFIG_DRM_GPUVM                                policy<{'arm64': 'y'}>
 CONFIG_DRM_PANEL_HIMAX_HX83102                  policy<{'arm64': 'n'}>
 CONFIG_DRM_PANEL_ILITEK_ILI9806E                policy<{'arm64': '-'}>
 CONFIG_DRM_PANEL_LINCOLNTECH_LCD197             policy<{'arm64': 'n'}>
@@ -185,9 +179,9 @@ CONFIG_DRM_XE_USERPTR_INVAL_INJECT              policy<{'arm64': '-'}>
 CONFIG_DRM_XE_WERROR                            policy<{'arm64': '-'}>
 CONFIG_EC_LENOVO_YOGA_C630                      policy<{'arm64': 'n'}>
 CONFIG_EXTENDED_MODVERSIONS                     policy<{'arm64': '-'}>
-CONFIG_GCC_VERSION                              policy<{'arm64': '150300'}>
 CONFIG_GENDWARFKSYMS                            policy<{'arm64': '-'}>
 CONFIG_GENKSYMS                                 policy<{'arm64': '-'}>
+CONFIG_HAVE_EXIT_THREAD                         policy<{'arm64': 'y'}>
 CONFIG_HAVE_PAGE_SIZE_16KB                      policy<{'arm64': 'y'}>
 CONFIG_HUGETLB_PMD_PAGE_TABLE_SHARING           policy<{'arm64': 'y'}>
 CONFIG_INTEL_MEI                                policy<{'arm64': '-'}>
@@ -195,6 +189,7 @@ CONFIG_INTEL_MEI_ME                             policy<{'arm64': '-'}>
 CONFIG_INTEL_MEI_TXE                            policy<{'arm64': '-'}>
 CONFIG_INTEL_MEI_VSC                            policy<{'arm64': '-'}>
 CONFIG_INTEL_MEI_VSC_HW                         policy<{'arm64': '-'}>
+CONFIG_INTEL_SSEI                               policy<{'arm64': '-'}>
 CONFIG_INTEL_VSC                                policy<{'arm64': '-'}>
 CONFIG_MARVELL_GTI_WDT                          policy<{'arm64': 'y'}>
 CONFIG_MD_LINEAR                                policy<{'arm64': 'n'}>
@@ -211,14 +206,10 @@ CONFIG_PAGE_BLOCK_MAX_ORDER                     policy<{'arm64': '11'}>
 CONFIG_PAGE_SHIFT                               policy<{'arm64': '14'}>
 CONFIG_PAGE_SIZE_16KB                           policy<{'arm64': 'y'}>
 CONFIG_PCIE_APPLE                               policy<{'arm64': 'y'}>
-CONFIG_RUSTC_LLVM_MAJOR_VERSION                 policy<{'arm64': '22'}>
-CONFIG_RUSTC_LLVM_VERSION                       policy<{'arm64': '220106'}>
-CONFIG_RUSTC_VERSION                            policy<{'arm64': '109701'}>
-CONFIG_RUSTC_VERSION_TEXT                       policy<{'arm64': '"rustc 1.97.1 (8bab26f4f 2026-07-14) (built from a source tarball)"'}>
 CONFIG_RUST_APPLE_MAILBOX                       policy<{'arm64': 'y'}>
 CONFIG_RUST_APPLE_RTKIT                         policy<{'arm64': 'y'}>
-CONFIG_RUST_DRM_GPUVM                           policy<{'arm64': 'y'}>
 CONFIG_RUST_DRM_SCHED                           policy<{'arm64': 'y'}>
+CONFIG_SATA_INIC162X                            policy<{'arm64': '-'}>
 CONFIG_SENSORS_MAX17616                         policy<{'arm64': 'n'}>
 CONFIG_SHADOW_CALL_STACK                        policy<{'arm64': 'n'}>
 CONFIG_SND_HDA_I915                             policy<{'arm64': '-'}>
