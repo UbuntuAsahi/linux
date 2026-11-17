@@ -123,6 +123,9 @@ CONFIG_VIDEO_APPLE_ISP                          policy<{'arm64': 'm'}>
 CONFIG_VIDEO_APPLE_ISP                          note<'{Asahi enablement config}'>
 
 
+CONFIG_VIDEO_APPLE_MSR                          policy<{'arm64': 'm'}>
+CONFIG_VIDEO_APPLE_MSR                          note<'{Asahi enablement config}'>
+
 # ---- Annotations without notes ----
 
 CONFIG_AMLOGIC_THERMAL                          policy<{'arm64': '-'}>
